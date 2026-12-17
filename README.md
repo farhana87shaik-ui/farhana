@@ -19,6 +19,18 @@ Java
 Python 
 html
 css
+c language 
 
-c language fr
+
+
+
+🎯 My Goals
+
+Build real-world projects.
+
+Improve my coding skills.
+
+Learn AI and backend technologies.
+
+Contribute to open-source projects.
 
